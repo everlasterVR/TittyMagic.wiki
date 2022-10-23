@@ -1,4 +1,4 @@
 
 ***
 
-[< Plugin Presets](https://github.com/everlasterVR/TittyMagic/wiki/Plugin-Presets) | [Known Issues >](https://github.com/everlasterVR/TittyMagic/wiki/Known-Issues)
+[< Plugin Presets](Plugin-Presets) | [Known Issues >](Known-Issues)

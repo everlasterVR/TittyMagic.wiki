@@ -1,4 +1,4 @@
 
 ***
 
-[< Main Joint Physics Parameters](https://github.com/everlasterVR/TittyMagic/wiki/Main-Joint-Physics-Parameters) | [Directional Force Morphing >](https://github.com/everlasterVR/TittyMagic/wiki/Directional-Force-Morphing)
+[< Main Joint Physics Parameters](Main-Joint-Physics-Parameters) | [Directional Force Morphing >](Directional-Force-Morphing)

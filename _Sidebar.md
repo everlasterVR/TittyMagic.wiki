@@ -1,37 +1,37 @@
 ## [Home](https://github.com/everlasterVR/TittyMagic/wiki)
 
-**[Frame Rate, Physics Rate and Performance](https://github.com/everlasterVR/TittyMagic/wiki/Frame-Rate,-Physics-Rate-and-Performance)**
+**[Frame Rate, Physics Rate and Performance](Frame-Rate,-Physics-Rate-and-Performance)**
 
-## [Main Features](https://github.com/everlasterVR/TittyMagic/wiki/Main-Features)
+## [Main Features](Main-Features)
 
-**[Breast Softness, Quickness and Mass](https://github.com/everlasterVR/TittyMagic/wiki/Breast-Softness,-Quickness-and-Mass)**
+**[Breast Softness, Quickness and Mass](Breast-Softness,-Quickness-and-Mass)**
 
-**[Main Joint Physics Parameters](https://github.com/everlasterVR/TittyMagic/wiki/Main-Joint-Physics-Parameters)**
+**[Main Joint Physics Parameters](Main-Joint-Physics-Parameters)**
 
-**[Soft Physics Parameters](https://github.com/everlasterVR/TittyMagic/wiki/Soft-Physics-Parameters)**
+**[Soft Physics Parameters](Soft-Physics-Parameters)**
 
-**[Directional Force Morphing](https://github.com/everlasterVR/TittyMagic/wiki/Directional-Force-Morphing)**
+**[Directional Force Morphing](Directional-Force-Morphing)**
 
-**[Breast Gravity](https://github.com/everlasterVR/TittyMagic/wiki/Breast-Gravity)**
+**[Breast Gravity](Breast-Gravity)**
 
-**[Directional Force Physics](https://github.com/everlasterVR/TittyMagic/wiki/Directional-Force-Physics)**
+**[Directional Force Physics](Directional-Force-Physics)**
 
-**[Hard Collider Configuration](https://github.com/everlasterVR/TittyMagic/wiki/Hard-Collider-Configuration)**
+**[Hard Collider Configuration](Hard-Collider-Configuration)**
 
-**[Adaptive Collider Friction](https://github.com/everlasterVR/TittyMagic/wiki/Adaptive-Collider-Friction)**
+**[Adaptive Collider Friction](Adaptive-Collider-Friction)**
 
 ## Advanced Usage
 
-**[Keybindings](https://github.com/everlasterVR/TittyMagic/wiki/Keybindings)**
+**[Keybindings](Keybindings)**
 
-**[Plugin Presets](https://github.com/everlasterVR/TittyMagic/wiki/Plugin-Presets)**
+**[Plugin Presets](Plugin-Presets)**
 
 ## Help
 
-**[Troubleshooting](https://github.com/everlasterVR/TittyMagic/wiki/Troubleshooting)**
+**[Troubleshooting](Troubleshooting)**
 
-**[Known Issues](https://github.com/everlasterVR/TittyMagic/wiki/Known-Issues)**
+**[Known Issues](Known-Issues)**
 
-**[Plugin Compatibility](https://github.com/everlasterVR/TittyMagic/wiki/Plugin-Compatibility)**
+**[Plugin Compatibility](Plugin-Compatibility)**
 
-**[Futa Support](https://github.com/everlasterVR/TittyMagic/wiki/Futa-Support)**
+**[Futa Support](Futa-Support)**
