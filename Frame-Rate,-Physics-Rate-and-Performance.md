@@ -1,4 +1,4 @@
 
 ***
 
-[< Home](https://github.com/everlasterVR/TittyMagic/wiki) | [Main Features >](Main-Features)
+[< Home](https://github.com/everlasterVR/TittyMagic/wiki) | [General Usage Tips >](General-Usage-Tips)

@@ -2,6 +2,8 @@
 
 **[Frame Rate, Physics Rate and Performance](Frame-Rate,-Physics-Rate-and-Performance)**
 
+**[General Usage Tips](General-Usage-Tips)**
+
 ## [Main Features](Main-Features)
 
 **[Breast Softness, Quickness and Mass](Breast-Softness,-Quickness-and-Mass)**
