@@ -1,4 +1,0 @@
-
-***
-
-[< Plugin Compatibility](Plugin-Compatibility)

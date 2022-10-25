@@ -2,7 +2,7 @@
 
 **[Frame Rate, Physics Rate and Performance](Frame-Rate,-Physics-Rate-and-Performance)**
 
-**[General Usage Tips](General-Usage-Tips)**
+**[General Usage Tips (WIP)](General-Usage-Tips)**
 
 ## [Main Features](Main-Features)
 
@@ -18,15 +18,15 @@
 
 **[Directional Force Physics](Directional-Force-Physics)**
 
-**[Hard Collider Configuration](Hard-Collider-Configuration)**
+**[Hard Collider Configuration (WIP)](Hard-Collider-Configuration)**
 
-**[Adaptive Collider Friction](Adaptive-Collider-Friction)**
+**[Adaptive Collider Friction (WIP)](Adaptive-Collider-Friction)**
 
 ## Advanced Usage
 
 **[Keybindings](Keybindings)**
 
-**[Plugin Presets](Plugin-Presets)**
+**[Plugin Presets (WIP)](Plugin-Presets)**
 
 ## Help
 
@@ -35,5 +35,3 @@
 **[Known Issues](Known-Issues)**
 
 **[Plugin Compatibility](Plugin-Compatibility)**
-
-**[Futa Support](Futa-Support)**
