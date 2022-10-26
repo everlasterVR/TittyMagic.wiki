@@ -2,7 +2,7 @@ Soft Physics Parameters include all of the adjustable settings from the Person a
 
 In normal VaM physics, only spring and damper can be adjusted separately for different sections of the breast. In TittyMagic, all soft physics parameters have Main, Outer, Areola and Nipple multipliers.
 
-The physics of each breast's soft tissue is simulated with 111 small colliders and their associated joints.
+The physics of each breast's soft tissue is simulated with 111 small colliders and their associated joints. The colliders can be visualized when editing the Fat Collider Radius and Fat Collider Depth parameters.
 
 > ℹ Enable the Apply Only To Left Breast checkbox to compare the manually adjusted value on the left breast to the automatically calculated value on the right breast. This makes it easy to check how the offset value affects the end result.
 

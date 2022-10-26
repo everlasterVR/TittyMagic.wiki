@@ -16,4 +16,4 @@ Fat spring increases when the breast is pulled out and decreases when it is push
 
 ***
 
-[< Breast Gravity](Breast-Gravity) | [Hard Collider Configuration >](Hard-Collider-Configuration)
+[< Breast Gravity](Breast-Gravity) | [Breast Hard Colliders >](Breast-Hard-Colliders)

@@ -11,22 +11,22 @@ TittyMagic controls or adjusts physics parameters, morphs and colliders automati
 
 ## Features
 
-[Breast Softness, Quickness and Mass](wiki/Breast-Softness,-Quickness-and-Mass)
+[Breast Softness, Quickness and Mass](Breast-Softness,-Quickness-and-Mass)
 
-[Main Joint Physics Parameters](wiki/Main-Joint-Physics-Parameters)
+[Main Joint Physics Parameters](Main-Joint-Physics-Parameters)
 
-[Soft Physics Parameters](wiki/Soft-Physics-Parameters)
+[Soft Physics Parameters](Soft-Physics-Parameters)
 
-[Directional Force Morphing](wiki/Directional-Force-Morphing)
+[Directional Force Morphing](Directional-Force-Morphing)
 
-[Breast Gravity](wiki/Breast-Gravity)
+[Breast Gravity](Breast-Gravity)
 
-[Directional Force Physics](wiki/Directional-Force-Physics)
+[Directional Force Physics](Directional-Force-Physics)
 
-[Hard Collider Configuration](wiki/Hard-Collider-Configuration)
+[Breast Hard Colliders](Breast-Hard-Colliders)
 
-[Adaptive Collider Friction](wiki/Adaptive-Collider-Friction)
+[Collider Friction](Collider-Friction)
 
 ***
 
-[< General Usage Tips](General-Usage-Tips) | [Breast Softness, Quickness and Mass >](Breast-Softness,-Quickness-and-Mass)
+[< Frame Rate, Physics Rate and Performance](Frame-Rate,-Physics-Rate-and-Performance) | [Breast Softness, Quickness and Mass >](Breast-Softness,-Quickness-and-Mass)

@@ -4,14 +4,9 @@ As a rule, any other plugin adjusting breast physics settings, breast morphs or 
 
 Plugins which adjust morphs continuously/dynamically can cause issues with TittyMagic, even if the morphs are not specifically breast morphs. As long as the morphs being adjusted are not marked Pose morphs and affect skin vertices in the chest area (even a little bit), TittyMagic will detect changes to those morphs as indications that breast size has changed. When the Auto-Update Mass checkbox is checked (which it is by default), this triggers a calibration which freezes animation for a short duration.
 
-Plugins that are known to have this issue include at least:
+These plugins are still usable with TittyMagic when Auto-Update Mass is unchecked. But to prevent the issue in the first place, other plugins should only animate morphs where `isPoseControl` is set to `true` in the morph .vmi file.
 
-- E-Motion 4.0
-- VAMMoan
-
-These plugins are still usable with TittyMagic if Auto-Update Mass is unchecked. But to prevent the issue in the first place, morphs adjusted dynamically while TittyMagic is active should be marked as Pose morphs: set `isPoseControl: true` in the morph .vmi file.
-
-The issue in general concerns any non-pose morph adjustments, e.g. ones done with transition triggers in the scene, or ones done manually in the Female Morphs tab.
+The issue in general concerns any non-pose morph adjustments that affect breast vertices: ones done with transition triggers in the scene, or ones done manually in the Female Morphs tab, etc.
 
 ### Plugins which animate bone morphs
 

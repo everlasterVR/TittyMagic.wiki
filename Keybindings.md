@@ -13,4 +13,4 @@ TittyMagic has support for some actions to be triggered with [Keybindings](https
 
 ***
 
-[< Adaptive Collider Friction](Adaptive-Collider-Friction) | [Plugin Presets >](Plugin-Presets)
+[< Collider Friction](Collider-Friction) | [Plugin Presets >](Plugin-Presets)

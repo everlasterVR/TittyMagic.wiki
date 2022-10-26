@@ -2,7 +2,7 @@ Directional force morphing applies morphs based on the direction that the breast
 
 ![image](https://user-images.githubusercontent.com/70098565/197838538-e6c2277a-1798-4394-a252-c725bb895254.png)
 
-Reducing the amount of morphing can make breasts lose volume when there's collision. Increasing the multipliers too much can make breasts "floaty" and return too slowly to their normal shape. Generally, significant changes to the multipliers are not useful, they are just for tweaking the end result.
+Note that educing the amount of morphing can make breasts lose volume when there's collision. Increasing the multipliers too much can make breasts "floaty" and return too slowly to their normal shape. Generally, significant changes to the multipliers are not very useful, the multipliers are more for tweaking the end result.
 
 | Slider | Explanation | Trigger target |
 |--------|-------------|----------------|

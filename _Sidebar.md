@@ -2,8 +2,6 @@
 
 **[Frame Rate, Physics Rate and Performance](Frame-Rate,-Physics-Rate-and-Performance)**
 
-**[General Usage Tips (WIP)](General-Usage-Tips)**
-
 ## [Main Features](Main-Features)
 
 **[Breast Softness, Quickness and Mass](Breast-Softness,-Quickness-and-Mass)**
@@ -18,15 +16,15 @@
 
 **[Directional Force Physics](Directional-Force-Physics)**
 
-**[Hard Collider Configuration (WIP)](Hard-Collider-Configuration)**
+**[Breast Hard Colliders](Breast-Hard-Colliders)**
 
-**[Adaptive Collider Friction (WIP)](Adaptive-Collider-Friction)**
+**[Collider Friction](Collider-Friction)**
 
 ## Advanced Usage
 
 **[Keybindings](Keybindings)**
 
-**[Plugin Presets (WIP)](Plugin-Presets)**
+**[Plugin Presets](Plugin-Presets)**
 
 ## Help
 

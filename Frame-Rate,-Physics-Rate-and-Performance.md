@@ -9,11 +9,11 @@ In VR, frame rate is automatically synced with the headset's refresh rate. On de
 | Physics Rate | Explanation |
 |--------------|-------------|
 | Auto | ❌ Default option. Often Auto means 72Hz which is usually not something you can sync your display with, and it might change on the fly as well. |
-| 45 Hz | ❌ Avoid - animation won't look smooth. |
+| 45 Hz | ❌ It'll work if your fps is 45, but it's not going to look as nice as a higher physics rate. |
 | 60 Hz (Desktop) | ✅ The best option in most cases. |
-| 60 Hz (VR) | ⚠ Make sure your VR headset's display has the same refresh rate, or a multiple of. |
-| 72-90 Hz (Desktop) | ⚠ Make sure you can set a frame rate cap to the same number as the physics rate via FrameRateControl or VSync. |
-| 72-90 Hz (VR) | ⚠ Make sure your VR headset's display has the same refresh rate, or a multiple of. |
+| 60 Hz (VR) | ⚠ Make sure your VR headset's display can have the same refresh rate. |
+| 72-90 Hz (Desktop) | ⚠ Make sure you can set a frame rate cap to the same number as the physics rate by using FrameRateControl or VSync. |
+| 72-90 Hz (VR) | ⚠ Make sure your VR headset's display can have the same refresh rate. |
 | 120 Hz (Desktop) | ✅ Can look great on with frame rate locked to 60 fps or 120 fps. |
 | 120 Hz (VR) | ⚠ Probably too much for a stable frame rate. |
 
@@ -29,4 +29,4 @@ As long as you can maintain frame rate and physics rate in sync, the update cap 
 
 ***
 
-[< Home](https://github.com/everlasterVR/TittyMagic/wiki) | [General Usage Tips >](General-Usage-Tips)
+[< Home](https://github.com/everlasterVR/TittyMagic/wiki) | [Main Features >](Main-Features)
