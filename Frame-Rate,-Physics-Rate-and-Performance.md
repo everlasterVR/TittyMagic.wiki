@@ -14,7 +14,7 @@ In VR, frame rate is automatically synced with the headset's refresh rate. On de
 | 60 Hz (VR) | ⚠ Make sure your VR headset's display can have the same refresh rate. |
 | 72-90 Hz (Desktop) | ⚠ Make sure you can set a frame rate cap to the same number as the physics rate by using FrameRateControl or VSync. |
 | 72-90 Hz (VR) | ⚠ Make sure your VR headset's display can have the same refresh rate. |
-| 120 Hz (Desktop) | ✅ Can look great on with frame rate locked to 60 fps or 120 fps. |
+| 120 Hz (Desktop) | ✅ Can look great with frame rate locked to 60 fps or 120 fps. |
 | 120 Hz (VR) | ⚠ Probably too much for a stable frame rate. |
 
 ## Physics Update Cap Options in User Preferences
